@@ -15,7 +15,7 @@ pipeline {
         stage('Clone Code') {
             steps {
                 echo '📥 Pulling latest code from GitHub...'
-                git url: 'https://github.com/yashkale402/Node_Js_Application.git', branch: 'main'
+                git branch: 'main', url: 'https://github.com/samikshachoudhari27/NodeJS-Application.git'
             }
         }
 
